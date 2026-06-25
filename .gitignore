@@ -1,0 +1,29 @@
+# Datasets
+data/
+class_images/
+paired_set/
+coco_list/
+
+# Experiment Outputs & Logs
+bre_results/
+experiments/
+logs/
+outputs/
+results/
+*.log
+
+# Model Weights
+models/
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.DS_Store
